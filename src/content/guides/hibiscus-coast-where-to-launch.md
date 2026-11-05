@@ -19,10 +19,10 @@ faqs:
   - question: "Is Whangaparaoa Harbour safe for beginners?"
     answer: "Mostly, yes. The harbour is the sheltered side of the peninsula, so the water stays flat when the gulf outside is choppy. Plan around the harbour mouth, which flows hard on a falling tide and is the one part beginners should avoid."
   - question: "Do you need a lifejacket to kayak in New Zealand?"
-    answer: "Yes. Maritime NZ requires a lifejacket to be worn on recreational craft six metres or under, which includes kayaks and SUPs. It has to be the right size for the person wearing it, and children need one that fits them."
+    answer: "Yes. Everyone on board has to wear a properly fitted, compliant lifejacket the whole time you are underway, on any recreational watercraft. That covers kayaks, paddleboards and jet skis, and checking it before you hit the water is the legal responsibility of the person in charge."
   - question: "Where can I hire a kayak on the Hibiscus Coast?"
     answer: "Paddlme is launching peer-to-peer kayak and SUP hire on the Hibiscus Coast in 2026, which means hiring from a local owner instead of a rental operator. Join the waitlist and we will tell you when it opens in your area."
-draft: true
+draft: false
 ---
 
 <!--
@@ -132,11 +132,13 @@ Wenderholm Regional Park sits at the Puhoi River mouth, about twenty minutes pas
 
 ## Lifejackets and the basics
 
-Everyone on board needs a lifejacket that fits them. Maritime NZ requires them to be worn on recreational craft six metres or under, which covers every kayak and SUP you'll hire.
+Everyone on board must wear a properly fitted, compliant lifejacket the whole time you're underway. New Zealand maritime law applies this to any recreational watercraft, which covers every kayak, paddleboard and jet ski in this guide. As the person in charge, making sure everyone is wearing one before you leave the shore is your legal responsibility.
+
+Fitting matters as much as wearing it. A child in an adult's lifejacket isn't compliant, and it won't hold their head clear if they end up in the water.
+
+[Maritime NZ has the detail on approved equipment and ratings](https://www.maritimenz.govt.nz/recreational-craft/getting-started/before-you-go/lifejackets/).
 
 Tell someone where you're going and when you'll be back. Parts of the east coast leave you with a long swim as the only way home if the wind gets up while you're out.
-
-<!-- VERIFY the current Maritime NZ wording and link the source. Don't state the rule without the citation. -->
 
 ## When to go
 
