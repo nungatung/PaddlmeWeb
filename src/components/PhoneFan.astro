@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import splash from '../assets/screens/splash.png';
+import browse from '../assets/screens/browse.png';
+import listing from '../assets/screens/listing.png';
+---
+
+<div class="phone-fan mx-auto aspect-[4/3] w-full max-w-[34rem] sm:max-w-[40rem] md:max-w-[46rem]">
+  <div class="phone-fan__glow" aria-hidden="true"></div>
+
+  <Image
+    src={browse}
+    alt="Browsing kayaks, SUPs and jet skis available for hire nearby on Paddlme"
+    widths={[220, 340]}
+    sizes="(min-width: 768px) 24vw, 32vw"
+    format="webp"
+    loading="lazy"
+    class="phone-fan__phone phone-fan__phone--left"
+  />
+
+  <Image
+    src={listing}
+    alt="Listing a kayak or SUP for hire in the Paddlme app"
+    widths={[220, 340]}
+    sizes="(min-width: 768px) 24vw, 32vw"
+    format="webp"
+    loading="lazy"
+    class="phone-fan__phone phone-fan__phone--right"
+  />
+
+  <Image
+    src={splash}
+    alt="Paddlme app splash screen"
+    widths={[300, 460]}
+    sizes="(min-width: 768px) 30vw, 38vw"
+    format="webp"
+    loading="eager"
+    fetchpriority="high"
+    class="phone-fan__phone phone-fan__phone--front"
+  />
+</div>

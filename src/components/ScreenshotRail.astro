@@ -1,0 +1,283 @@
+---
+import { Image } from 'astro:assets';
+import browse from '../assets/screens/browse.png';
+import listingDetail from '../assets/screens/listing-detail.png';
+import dates from '../assets/screens/dates.png';
+import profile from '../assets/screens/profile.png';
+import bookings from '../assets/screens/bookings.png';
+import messages from '../assets/screens/messages.png';
+
+const screens = [
+  {
+    img: browse,
+    alt: 'Browsing kayaks, SUPs and jet skis available for hire nearby on Paddlme',
+    tag: 'Discover',
+    title: 'Browse gear near you',
+    body: 'Filter by type and location. Real listings from real locals.',
+    tone: 'ocean',
+  },
+  {
+    img: listingDetail,
+    alt: 'Kayak listing detail showing price, owner profile and the book now button',
+    tag: 'Listings',
+    title: 'Full gear details',
+    body: 'Photos, price, owner profile and description. No surprises.',
+    tone: 'ocean',
+  },
+  {
+    img: dates,
+    alt: 'Selecting hire dates and duration with 2 hour, 4 hour and half day options',
+    tag: 'Booking',
+    title: 'Pick your dates and time',
+    body: '2 hours, half day, full day or a specific time slot. Book in under a minute.',
+    tone: 'ocean',
+  },
+  {
+    img: profile,
+    alt: 'Owner profile showing star rating, gear listings and rental history',
+    tag: 'Profiles',
+    title: 'Verified owners and renters',
+    body: 'Star ratings, review history and listings, all in one profile.',
+    tone: 'sand',
+  },
+  {
+    img: bookings,
+    alt: 'Managing hire bookings, confirming rentals and tracking safety handovers',
+    tag: 'For owners',
+    title: 'Manage your bookings',
+    body: 'Track rentals, confirm handovers and stay in control end to end.',
+    tone: 'sand',
+  },
+  {
+    img: messages,
+    alt: 'In-app messaging between owner and renter to coordinate pickup',
+    tag: 'Messages',
+    title: 'Chat safely in-app',
+    body: 'Coordinate pickup, ask questions, no number sharing needed.',
+    tone: 'ocean',
+  },
+] as const;
+---
+
+<section id="screens" class="overflow-hidden border-t border-ocean-100 bg-ocean-50 py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="text-xs font-bold uppercase tracking-[0.14em] text-sand-600">See it in action</p>
+      <h2
+        class="mt-4 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] text-ocean-950 md:text-[2.6rem]"
+      >
+        Built for the water
+      </h2>
+      <p class="mt-5 text-lg leading-relaxed text-ocean-700">
+        Everything you need to find gear, book a session, or manage your listings, all in one place.
+      </p>
+    </div>
+
+    <div class="relative mt-14">
+      <div
+        id="screenshot-track"
+        class="no-scrollbar flex snap-x gap-6 overflow-x-auto px-2 pb-6"
+        tabindex="0"
+        role="region"
+        aria-label="Paddlme app screenshots, scroll horizontally"
+      >
+        {
+          screens.map((screen) => (
+            <figure class="flex w-56 shrink-0 snap-start flex-col items-center sm:w-64">
+              <Image
+                src={screen.img}
+                alt={screen.alt}
+                widths={[224, 288, 384]}
+                sizes="(min-width: 640px) 16rem, 14rem"
+                format="webp"
+                loading="lazy"
+                class="w-full rounded-4xl shadow-lift ring-1 ring-ocean-950/[0.06]"
+              />
+              <figcaption class="mt-6 px-2 text-center">
+                <span
+                  class:list={[
+                    'inline-block rounded-md px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em]',
+                    screen.tone === 'sand'
+                      ? 'bg-sand-100 text-sand-600'
+                      : 'bg-ocean-950/[0.06] text-ocean-700',
+                  ]}
+                >
+                  {screen.tag}
+                </span>
+                <p class="mt-2.5 text-sm font-bold text-ocean-950">{screen.title}</p>
+                <p class="mt-1.5 text-xs leading-relaxed text-ocean-700">{screen.body}</p>
+              </figcaption>
+            </figure>
+          ))
+        }
+      </div>
+
+      <div
+        class="pointer-events-none absolute inset-y-0 left-0 hidden w-16 bg-gradient-to-r from-ocean-50 to-transparent md:block"
+        aria-hidden="true"
+      >
+      </div>
+      <div
+        class="pointer-events-none absolute inset-y-0 right-0 hidden w-16 bg-gradient-to-l from-ocean-50 to-transparent md:block"
+        aria-hidden="true"
+      >
+      </div>
+    </div>
+
+    <div class="mt-6 flex items-center justify-center gap-5">
+      <button
+        id="rail-prev"
+        type="button"
+        aria-label="Previous screenshot"
+        class="grid h-10 w-10 cursor-pointer place-items-center rounded-full border border-ocean-200 bg-white text-ocean-800 shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-ocean-300"
+      >
+        <svg
+          class="h-5 w-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M15 18l-6-6 6-6"></path>
+        </svg>
+      </button>
+
+      <div id="screenshot-dots" class="flex items-center gap-1"></div>
+
+      <button
+        id="rail-next"
+        type="button"
+        aria-label="Next screenshot"
+        class="grid h-10 w-10 cursor-pointer place-items-center rounded-full border border-ocean-200 bg-white text-ocean-800 shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-ocean-300"
+      >
+        <svg
+          class="h-5 w-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M9 6l6 6-6 6"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const track = document.getElementById('screenshot-track');
+  const dotsWrap = document.getElementById('screenshot-dots');
+  const prev = document.getElementById('rail-prev');
+  const next = document.getElementById('rail-next');
+
+  if (track && dotsWrap) {
+    const slides = Array.from(track.querySelectorAll('figure')) as HTMLElement[];
+    let index = 0;
+    let dotEls: HTMLButtonElement[] = [];
+
+    const step = () => {
+      const a = slides[0];
+      const b = slides[1];
+      if (a && b) return b.offsetLeft - a.offsetLeft || a.offsetWidth;
+      return a?.offsetWidth ?? 1;
+    };
+    const maxScroll = () => Math.max(0, track.scrollWidth - track.clientWidth);
+
+    const lastIndex = () => {
+      const max = maxScroll();
+      let last = 0;
+      for (let i = 0; i < slides.length; i++) if (i * step() <= max + 1) last = i;
+      return last;
+    };
+
+    const offsetFor = (i: number) => Math.min(i * step(), maxScroll());
+
+    const buildDots = () => {
+      const count = lastIndex() + 1;
+      if (dotEls.length === count) return;
+      dotsWrap.innerHTML = '';
+      dotEls = [];
+      for (let i = 0; i < count; i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot grid h-6 w-6 place-items-center';
+        dot.setAttribute('aria-label', 'Go to screenshot ' + (i + 1));
+
+        const bar = document.createElement('span');
+        bar.className =
+          'dot-bar block h-2 w-2 rounded-full bg-ocean-200 transition-all duration-300';
+        dot.appendChild(bar);
+
+        dot.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(dot);
+        dotEls.push(dot);
+      }
+    };
+
+    const paint = () => {
+      dotEls.forEach((dot, i) => {
+        const active = i === index;
+        const bar = dot.firstElementChild as HTMLElement | null;
+        if (bar) {
+          bar.classList.toggle('bg-ocean-700', active);
+          bar.classList.toggle('w-6', active);
+          bar.classList.toggle('bg-ocean-200', !active);
+          bar.classList.toggle('w-2', !active);
+        }
+        if (active) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+
+      const max = lastIndex();
+      if (prev) {
+        (prev as HTMLButtonElement).disabled = index <= 0;
+        prev.classList.toggle('opacity-40', index <= 0);
+      }
+      if (next) {
+        (next as HTMLButtonElement).disabled = index >= max;
+        next.classList.toggle('opacity-40', index >= max);
+      }
+    };
+
+    function goTo(i: number) {
+      index = Math.max(0, Math.min(i, lastIndex()));
+      track.scrollTo({ left: offsetFor(index), behavior: 'smooth' });
+      paint();
+    }
+
+    let raf = 0;
+    track.addEventListener(
+      'scroll',
+      () => {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(() => {
+          index = Math.max(0, Math.min(Math.round(track.scrollLeft / step()), lastIndex()));
+          paint();
+        });
+      },
+      { passive: true }
+    );
+
+    prev?.addEventListener('click', () => goTo(index - 1));
+    next?.addEventListener('click', () => goTo(index + 1));
+
+    let resizeRaf = 0;
+    window.addEventListener('resize', () => {
+      cancelAnimationFrame(resizeRaf);
+      resizeRaf = requestAnimationFrame(() => {
+        buildDots();
+        index = Math.max(0, Math.min(index, lastIndex()));
+        paint();
+      });
+    });
+
+    buildDots();
+    paint();
+  }
+</script>

@@ -1,0 +1,241 @@
+---
+/**
+ * Guide layout. Wraps BaseLayout so the article's own schema joins the
+ * Organization/WebSite graph rather than replacing it.
+ *
+ * The visible FAQ and the FAQPage JSON-LD are both built from `faqs`, so they
+ * cannot drift apart.
+ */
+import BaseLayout from './BaseLayout.astro';
+import { Image } from 'astro:assets';
+import logoMark from '../assets/brand/logo-mark-light.png';
+import { SITE, absolute, NAV } from '../consts';
+
+interface Faq {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  publishDate: Date;
+  updatedDate?: Date;
+  author?: string;
+  authorNote?: string;
+  ogImage?: string;
+  faqs?: Faq[];
+}
+
+const {
+  title,
+  description,
+  publishDate,
+  updatedDate,
+  author = SITE.name,
+  authorNote,
+  ogImage = SITE.defaultOgImage,
+  faqs = [],
+} = Astro.props;
+
+const canonical = absolute(Astro.url.pathname);
+const modified = updatedDate ?? publishDate;
+const iso = (d: Date) => d.toISOString();
+const human = (d: Date) =>
+  d.toLocaleDateString('en-NZ', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'Pacific/Auckland',
+  });
+
+const schema = [
+  {
+    '@type': 'Article',
+    headline: title,
+    description,
+    datePublished: iso(publishDate),
+    dateModified: iso(modified),
+    image: [absolute(ogImage)],
+    author: { '@type': 'Organization', name: author, url: SITE.url },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+    inLanguage: SITE.lang,
+    isAccessibleForFree: true,
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: absolute('/guides/') },
+      { '@type': 'ListItem', position: 3, name: title, item: canonical },
+    ],
+  },
+  ...(faqs.length
+    ? [
+        {
+          '@type': 'FAQPage',
+          mainEntity: faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.question,
+            acceptedAnswer: { '@type': 'Answer', text: f.answer },
+          })),
+        },
+      ]
+    : []),
+];
+---
+
+<BaseLayout title={title} description={description} ogImage={ogImage} ogType="article" schema={schema}>
+  <header class="bg-ocean-950">
+    <div class="mx-auto flex max-w-3xl items-center justify-between px-5 py-4 sm:px-8">
+      <a href="/" class="flex items-center gap-2.5" aria-label="Paddlme — home">
+        <Image src={logoMark} alt="" width={80} format="webp" class="h-9 w-9" />
+        <span class="font-brand text-xl tracking-tight text-white">Paddlme</span>
+      </a>
+      <a
+        href="/"
+        class="rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/20"
+      >
+        Back to site
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
+    <nav aria-label="Breadcrumb" class="text-sm text-ocean-600">
+      <a href="/" class="hover:text-ocean-900">Home</a>
+      <span aria-hidden="true"> / </span>
+      <a href="/guides/" class="hover:text-ocean-900">Guides</a>
+    </nav>
+
+    <h1
+      class="mt-5 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] text-ocean-950 md:text-[2.6rem]"
+    >
+      {title}
+    </h1>
+
+    <p class="mt-4 text-sm text-ocean-600">
+      <time datetime={iso(modified).slice(0, 10)}>Updated {human(modified)}</time>
+      <span aria-hidden="true"> · </span>
+      By {author}
+    </p>
+
+    <article class="prose-guide mt-8">
+      <slot />
+    </article>
+
+    {
+      faqs.length > 0 && (
+        <section class="mt-14 border-t border-ocean-100 pt-10" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="font-display text-2xl font-extrabold tracking-tight text-ocean-950">
+            Common questions
+          </h2>
+          <div class="mt-6 divide-y divide-ocean-100 border-y border-ocean-100">
+            {faqs.map((f) => (
+              <details class="group py-1">
+                <summary class="flex cursor-pointer items-center justify-between gap-6 py-4 font-semibold text-ocean-900">
+                  {f.question}
+                </summary>
+                <p class="pb-5 leading-relaxed text-ocean-700">{f.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      authorNote && (
+        <aside class="mt-12 rounded-3xl bg-ocean-50 p-6 text-sm leading-relaxed text-ocean-700">
+          <p class="font-bold text-ocean-950">About this guide</p>
+          <p class="mt-2">{authorNote}</p>
+        </aside>
+      )
+    }
+
+    <div class="mt-12 rounded-4xl bg-ocean-900 p-8 text-white">
+      <h2 class="font-display text-2xl font-extrabold tracking-tight">Hire gear near you</h2>
+      <p class="mt-3 max-w-[46ch] leading-relaxed text-white/70">
+        Paddlme connects you with locals hiring out kayaks and SUPs on the Hibiscus Coast. Join the
+        waitlist and we'll tell you when it opens in your area.
+      </p>
+      <a
+        href="/#waitlist"
+        class="mt-6 inline-block rounded-2xl bg-white px-6 py-3 font-bold text-ocean-900 transition-transform duration-200 hover:-translate-y-0.5"
+      >
+        Join the waitlist
+      </a>
+    </div>
+  </main>
+
+  <footer class="border-t border-ocean-100">
+    <div
+      class="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm text-ocean-600 sm:px-8"
+    >
+      <p>&copy; {new Date().getFullYear()} {SITE.name}. Built in Aotearoa.</p>
+      <nav class="flex flex-wrap gap-x-6 gap-y-2" aria-label="Footer">
+        {NAV.map((link) => <a href={link.href} class="hover:text-ocean-950">{link.label}</a>)}
+        <a href="/guides/" class="hover:text-ocean-950">Guides</a>
+        <a href="/privacy/" class="hover:text-ocean-950">Privacy</a>
+        <a href="/terms/" class="hover:text-ocean-950">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</BaseLayout>
+
+<style>
+  .prose-guide :global(h2) {
+    margin-top: 2.5rem;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: #081f2d;
+  }
+  .prose-guide :global(h3) {
+    margin-top: 1.75rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #081f2d;
+  }
+  .prose-guide :global(p),
+  .prose-guide :global(li) {
+    margin-top: 0.9rem;
+    line-height: 1.75;
+    color: #1d5571;
+  }
+  .prose-guide :global(strong) {
+    color: #081f2d;
+    font-weight: 700;
+  }
+  .prose-guide :global(a) {
+    color: #1d5571;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .prose-guide :global(ul) {
+    margin-top: 0.9rem;
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .prose-guide :global(table) {
+    margin-top: 1.25rem;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+  .prose-guide :global(th) {
+    text-align: left;
+    font-weight: 700;
+    color: #081f2d;
+    border-bottom: 1px solid #c3deeb;
+    padding: 0.6rem 0.75rem 0.6rem 0;
+  }
+  .prose-guide :global(td) {
+    border-bottom: 1px solid #e2eff6;
+    padding: 0.6rem 0.75rem 0.6rem 0;
+    vertical-align: top;
+    color: #1d5571;
+  }
+</style>

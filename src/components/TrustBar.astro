@@ -1,0 +1,98 @@
+---
+const items = [
+  {
+    label: 'Secure payments',
+    suffix: 'on every booking',
+    icon: 'lock',
+  },
+  {
+    label: 'Owner gear protection',
+    suffix: 'included',
+    icon: 'shield',
+  },
+  {
+    label: 'Verified renter profiles',
+    suffix: '',
+    icon: 'user',
+  },
+  {
+    label: 'NZ-built',
+    suffix: '& operated',
+    icon: 'flag',
+  },
+] as const;
+---
+
+<div class="border-b border-ocean-100 bg-white">
+  <div class="mx-auto max-w-6xl px-5 py-5 sm:px-8">
+    <ul class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm text-ocean-700">
+      {
+        items.map((item, i) => (
+          <>
+            {i > 0 && <li class="hidden h-4 w-px bg-ocean-100 sm:block" aria-hidden="true" />}
+            <li class="flex items-center gap-2.5">
+              {item.icon === 'lock' && (
+                <svg
+                  class="h-[18px] w-[18px] shrink-0 text-ocean-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="4" y="10.5" width="16" height="10.5" rx="2.5" />
+                  <path d="M8 10.5V7a4 4 0 0 1 8 0v3.5" />
+                </svg>
+              )}
+              {item.icon === 'shield' && (
+                <svg
+                  class="h-[18px] w-[18px] shrink-0 text-ocean-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3l7 3v5.5c0 4.2-2.9 7.9-7 9.5-4.1-1.6-7-5.3-7-9.5V6l7-3z" />
+                  <path d="M9 12l2 2 4-4.5" />
+                </svg>
+              )}
+              {item.icon === 'user' && (
+                <svg
+                  class="h-[18px] w-[18px] shrink-0 text-ocean-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9.5" cy="8" r="3.5" />
+                  <path d="M3.5 20c0-3.31 2.69-6 6-6 1.24 0 2.4.38 3.35 1.03" />
+                  <path d="M15 17.5l2 2 4.5-4.5" />
+                </svg>
+              )}
+              {item.icon === 'flag' && (
+                <span
+                  class="grid h-[18px] w-[18px] shrink-0 place-items-center rounded-full bg-ocean-700 text-[9px] font-bold text-white"
+                  aria-hidden="true"
+                >
+                  NZ
+                </span>
+              )}
+              <span>
+                <strong class="font-semibold text-ocean-900">{item.label}</strong>{' '}
+                {item.suffix}
+              </span>
+            </li>
+          </>
+        ))
+      }
+    </ul>
+  </div>
+</div>

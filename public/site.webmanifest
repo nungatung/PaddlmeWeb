@@ -1,0 +1,21 @@
+{
+  "name": "Paddlme",
+  "short_name": "Paddlme",
+  "description": "Hire kayaks, SUPs and jet skis from locals near you, or list your gear free.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#081F2D",
+  "background_color": "#081F2D",
+  "display": "standalone",
+  "start_url": "/"
+}

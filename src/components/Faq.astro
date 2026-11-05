@@ -1,0 +1,62 @@
+---
+import { FAQ } from '../data/faq';
+---
+
+<section id="faq" class="border-t border-ocean-100 bg-ocean-50 py-24 md:py-32">
+  <div class="mx-auto max-w-3xl px-5 sm:px-8">
+    <div class="max-w-xl">
+      <p class="text-xs font-bold uppercase tracking-[0.14em] text-sand-600">Questions</p>
+      <h2
+        class="mt-4 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] text-ocean-950 md:text-[2.6rem]"
+      >
+        Common questions
+      </h2>
+      <p class="mt-4 leading-relaxed text-ocean-700">
+        Everything you need to know before joining the waitlist.
+      </p>
+    </div>
+
+    <div class="mt-12 divide-y divide-ocean-200 border-y border-ocean-200">
+      {
+        FAQ.map((item) => (
+          <details class="faq-item" name="faq">
+            <summary class="faq-question flex cursor-pointer items-center justify-between gap-6 py-5 text-left font-semibold text-ocean-900 transition-colors hover:text-ocean-950">
+              <span>{item.question}</span>
+              <svg
+                class="faq-chevron h-5 w-5 shrink-0 text-ocean-600"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="max-w-[68ch] pb-6 leading-relaxed text-ocean-700">{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary {
+    list-style: none;
+  }
+  .faq-chevron {
+    transition: transform 0.25s ease;
+  }
+  .faq-item[open] .faq-chevron {
+    transform: rotate(180deg);
+  }
+  .faq-item[open] .faq-question {
+    color: #0a2531;
+  }
+</style>

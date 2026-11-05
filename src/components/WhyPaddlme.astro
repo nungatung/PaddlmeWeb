@@ -1,0 +1,117 @@
+---
+import { Image } from 'astro:assets';
+import logoMark from '../assets/brand/logo-mark-light.png';
+import icon4 from '../assets/icons/icon4.png';
+import icon2 from '../assets/icons/icon2.png';
+import icon3 from '../assets/icons/icon3.png';
+---
+
+<section id="about" class="border-t border-ocean-100 bg-white py-24 md:py-32">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-end lg:gap-16">
+      <h2
+        class="min-w-0 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] text-ocean-950 md:text-[2.6rem]"
+      >
+        More adventure,<br class="hidden sm:block" /> less overhead
+      </h2>
+      <p class="min-w-0 max-w-[62ch] text-lg leading-relaxed text-ocean-700">
+        New Zealand has 15,000 km of coastline, and most of us never see it from the water because
+        we can't justify the cost of gear we'd use a handful of times a year. Paddlme changes that.
+        Borrow quality gear from someone in your suburb. No storage, no maintenance, no membership.
+        Just you, a paddle, and Aotearoa's waters.
+      </p>
+    </div>
+
+    <div class="mt-16 grid gap-5 md:grid-cols-3">
+      <article
+        class="relative flex flex-col overflow-hidden rounded-4xl bg-gradient-to-br from-ocean-100 via-ocean-50 to-white p-8 ring-1 ring-ocean-100 md:col-span-2 md:row-span-2 md:p-10"
+      >
+        <Image
+          src={icon4}
+          alt=""
+          widths={[96, 160]}
+          sizes="96px"
+          format="webp"
+          loading="lazy"
+          class="h-20 w-20 self-start object-contain md:h-24 md:w-24"
+        />
+        <h3
+          class="mt-6 font-display text-2xl font-extrabold tracking-tight text-ocean-950 md:mt-8 md:text-3xl"
+        >
+          Paddle anywhere in NZ
+        </h3>
+        <p class="mt-4 max-w-[52ch] text-lg leading-relaxed text-ocean-700">
+          Access gear wherever you are: at the bach, on a road trip, or in your own backyard. Quality
+          kit from locals right where you need it. No trailer required.
+        </p>
+        <div class="mt-auto border-t border-ocean-200/70 pt-6 text-sm text-ocean-600">
+          Coast, lake or river. If there's water, there's gear nearby.
+        </div>
+      </article>
+
+      <article class="flex flex-col rounded-4xl bg-ocean-50 p-7 ring-1 ring-ocean-100">
+        <Image
+          src={icon2}
+          alt=""
+          widths={[96, 128]}
+          sizes="64px"
+          format="webp"
+          loading="lazy"
+          class="h-16 w-16 object-contain"
+        />
+        <h3 class="mt-5 text-xl font-bold tracking-tight text-ocean-950">Try before you buy</h3>
+        <p class="mt-3 leading-relaxed text-ocean-700">
+          Rent different models from locals until you find your perfect match.
+        </p>
+      </article>
+
+      <article class="flex flex-col rounded-4xl bg-ocean-50 p-7 ring-1 ring-ocean-100">
+        <Image
+          src={icon3}
+          alt=""
+          widths={[96, 128]}
+          sizes="64px"
+          format="webp"
+          loading="lazy"
+          class="h-16 w-16 object-contain"
+        />
+        <h3 class="mt-5 text-xl font-bold tracking-tight text-ocean-950">Earn from what you own</h3>
+        <p class="mt-3 leading-relaxed text-ocean-700">
+          That kayak in your garage could be earning. List it in minutes and keep 90%.
+        </p>
+      </article>
+    </div>
+
+    <div
+      class="cta-shell mt-20 rounded-4xl px-6 py-16 text-center text-white shadow-deep md:rounded-5xl md:px-16 md:py-20"
+    >
+      <Image
+        src={logoMark}
+        alt=""
+        widths={[128, 224]}
+        sizes="112px"
+        format="webp"
+        loading="lazy"
+        class="mx-auto h-24 w-24 md:h-28 md:w-28"
+      />
+
+      <h2
+        class="mt-8 font-display text-3xl font-extrabold leading-tight tracking-[-0.025em] md:text-[2.75rem]"
+      >
+        Be first in the water
+      </h2>
+      <p class="mx-auto mt-5 max-w-[54ch] text-lg leading-relaxed text-white/70">
+        We're building a local gear network that makes New Zealand's coastline accessible to
+        everyone. Join the waitlist and we'll let you know the moment Paddlme goes live in your area.
+      </p>
+
+      <a
+        href="#waitlist"
+        class="mt-9 inline-block rounded-2xl bg-white px-10 py-4 text-lg font-bold text-ocean-900 shadow-deep transition-transform duration-200 hover:-translate-y-0.5 active:translate-y-0"
+      >
+        Secure my spot
+      </a>
+      <p class="mt-4 text-sm text-white/45">No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>

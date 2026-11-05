@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import GuideLayout from '../../layouts/GuideLayout.astro';
+
+/**
+ * One route renders every guide. Adding an article is dropping a .md file into
+ * src/content/guides and setting `draft: false`.
+ *
+ * Drafts render in dev so they can be previewed, but are excluded from
+ * production builds.
+ */
+export async function getStaticPaths() {
+  const guides = await getCollection('guides', ({ data }) =>
+    import.meta.env.PROD ? !data.draft : true
+  );
+
+  return guides.map((entry) => ({
+    params: { id: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<GuideLayout {...entry.data}>
+  <Content />
+</GuideLayout>
