@@ -3,91 +3,376 @@ import LegalLayout from '../layouts/LegalLayout.astro';
 ---
 
 <LegalLayout
-  title="Privacy policy"
-  updated="12 October 2026"
-  description="How Paddlme collects, uses and stores personal information from the waitlist at paddlme.com."
+  title="Beta privacy policy"
+  updated="18 December 2026"
+  description="How Paddlme handles personal information during the founding-member beta."
 >
   <p>
-    Paddlme is a New Zealand peer-to-peer marketplace for hiring water sports gear. The app is not
-    live yet. This policy explains what we do with personal information collected through this
-    waitlist page at paddlme.com.
+    <strong>Beta period:</strong> 18 December 2026 until further notice.<br />
+    <strong>Operator:</strong> Shalum Samuels (Founder/Developer), operating under the working name
+    Paddlme.<br />
+    <strong>Privacy contact:</strong> <a href="mailto:beta@paddlme.com">beta@paddlme.com</a>
   </p>
 
-  <h2>What we collect</h2>
+  <p>
+    Paddlme is a working name and may change before commercial launch. The Paddlme logo will remain
+    unchanged if the brand name changes.
+  </p>
+
+  <h2>1. Scope</h2>
+  <p>
+    This policy explains how Paddlme handles personal information during the 100-person
+    founding-member beta. It covers the Tally waitlist, Paddlme account and app features, Firebase
+    feedback records, private Facebook Group, and optional user attachments.
+  </p>
+  <p>
+    It should be read together with the <a href="/terms/">Founding Member Beta Terms</a>. The
+    Privacy Act 2020 applies to Paddlme's handling of personal information.
+  </p>
+
+  <h2>2. Information we collect</h2>
+  <p><strong>Waitlist</strong></p>
+  <p>
+    The Tally form currently collects only first name and email address, but Paddlme may add or ask
+    for separate consent for optional role or device information. Paddlme will not treat a waitlist
+    response as an approved Paddlme account.
+  </p>
+  <p>The waitlist records may include:</p>
   <ul>
-    <li>The email address you give us if you join the waitlist.</li>
+    <li>first name;</li>
+    <li>email address;</li>
+    <li>submission timestamp;</li>
+    <li>invitation or acceptance status;</li>
+    <li>whether you agreed to the waitlist consent text;</li>
+    <li>and any optional beta eligibility answer Paddlme adds with disclosure.</li>
+  </ul>
+  <p>Tally processes submissions under Tally's own terms and privacy arrangements.</p>
+
+  <p><strong>Account and profile</strong></p>
+  <p>If you create a Paddlme account, we collect or receive:</p>
+  <ul>
+    <li>first and last name;</li>
+    <li>username;</li>
+    <li>email address;</li>
+    <li>account UID;</li>
     <li>
-      Standard analytics: the pages you view, where you came from, your approximate location derived
-      from your IP address, and your device and browser type. We use Google Analytics for this.
+      password or authentication status, depending on whether you use email or Google sign-in;
+    </li>
+    <li>profile photograph, biography, and location fields;</li>
+    <li>email-verification status;</li>
+    <li>profile rating and review records;</li>
+    <li>beta-terms acceptance version and timestamp;</li>
+    <li>Founding Member badge status; and</li>
+    <li>beta invite or cohort identifier.</li>
+  </ul>
+  <p>
+    Paddlme does not need or intend to store plain-text passwords. Firebase Authentication manages
+    account credentials for the configured sign-in method.
+  </p>
+
+  <p><strong>Listings and test activity</strong></p>
+  <p>
+    If you use app features during the beta, we may collect Listing text and images, category, test
+    price, location, availability, delivery settings, booking selections, messages, reviews,
+    safety-checklist entries, and handover status.
+  </p>
+  <p>
+    Do not enter real identity documents, passwords, payment details, or sensitive information into
+    public Listing fields or messages.
+  </p>
+
+  <p><strong>Beta feedback</strong></p>
+  <p>The in-app feedback form may collect:</p>
+  <ul>
+    <li>account name and UID;</li>
+    <li>email address;</li>
+    <li>feedback type;</li>
+    <li>page or feature;</li>
+    <li>description and reproduction steps;</li>
+    <li>severity;</li>
+    <li>browser, device, and operating-system information;</li>
+    <li>app URL and app/version identifier;</li>
+    <li>submission time;</li>
+    <li>screenshot or short screen-recording attachments;</li>
+    <li>beta invite or cohort status;</li>
+    <li>internal status and support notes; and</li>
+    <li>follow-up communications.</li>
+  </ul>
+  <p>
+    The form should display what data is attached and warn users not to submit card details,
+    passwords, identity documents, or another person's information.
+  </p>
+
+  <p><strong>Simulated payments</strong></p>
+  <p>
+    The beta is designed not to process real payments or collect real card details. Stripe test
+    elements may be used only with approved test card information.
+  </p>
+  <p>
+    Paddlme may store test payment status and transaction references needed to test the flow, but
+    should not store a real card number or card security code. Paddlme may receive limited test
+    transaction metadata such as status or test card type.
+  </p>
+  <p>
+    If real payments are enabled later, Paddlme will publish a new or updated payment privacy notice
+    and obtain any required consent before processing personal or financial information.
+  </p>
+
+  <p><strong>Private Facebook Group</strong></p>
+  <p>
+    The private Facebook Group may display your Facebook name, profile, posts, reactions, and
+    messages according to Facebook's settings. Paddlme can see the information Facebook makes
+    available to Group admins and will not routinely receive your email address through Facebook.
+  </p>
+  <p>Do not share personal or sensitive information in the Group.</p>
+
+  <p><strong>Location and technical information</strong></p>
+  <p>
+    Map and location features may process a search term or coordinates with Mapbox. Browser
+    geolocation is optional and must be permission-based. Paddlme may also receive IP address,
+    browser type, device identifier, timestamps, logs, and diagnostic data from Firebase, hosting,
+    analytics, or security providers.
+  </p>
+
+  <h2>3. Identity verification</h2>
+  <p>
+    Paddlme is not implementing Didit or another government-ID verification process for this beta.
+    The beta does not verify identity, citizenship, age beyond your account confirmation, or
+    professional qualifications.
+  </p>
+  <p>
+    Paddlme does not require or request identity documents through Tally, the app, feedback, or the
+    Facebook Group. If Paddlme introduces identity verification in the future, it will publish
+    separate terms and privacy disclosures before collecting documents or biometric information.
+  </p>
+
+  <h2>4. Why we collect personal information</h2>
+  <p>Paddlme uses personal information to:</p>
+  <ul>
+    <li>manage and select the founding-member cohort;</li>
+    <li>send invitations and beta updates;</li>
+    <li>create and secure Paddlme accounts;</li>
+    <li>
+      provide and test listings, profiles, messages, bookings, handovers, and safety features;
+    </li>
+    <li>display Founding Member badges;</li>
+    <li>diagnose bugs and test usability;</li>
+    <li>investigate misuse, fraud, or safety reports;</li>
+    <li>communicate with testers;</li>
+    <li>record beta terms acceptance;</li>
+    <li>measure whether the product works and which features are useful;</li>
+    <li>comply with legal, accounting, or regulatory obligations; and</li>
+    <li>protect Paddlme, testers, and third parties.</li>
+  </ul>
+  <p>
+    Paddlme will not sell personal information or use beta feedback for marketing automatically.
+    Optional marketing can occur only with a separate lawful consent or another permitted basis.
+  </p>
+
+  <h2>5. How we store and protect information</h2>
+  <p>
+    Waitlist information is stored in Tally. Paddlme app data is stored in Google/Firebase services,
+    including Authentication, Firestore, Storage, and applicable server functions. Feedback
+    attachments may be stored in Firebase Storage.
+  </p>
+  <p>Paddlme will apply reasonable measures appropriate to the beta, including:</p>
+  <ul>
+    <li>access limited to Paddlme administrators;</li>
+    <li>separate admin accounts with strong authentication;</li>
+    <li>signed-in submission for app feedback;</li>
+    <li>no public access to feedback or attachments;</li>
+    <li>server-side or Firebase rules preventing cross-user reads;</li>
+    <li>no full card numbers or passwords in feedback;</li>
+    <li>restricted deletion and export of report data;</li>
+    <li>basic malware or file-type review before admin download;</li>
+    <li>size limits for screenshots and recordings;</li>
+    <li>reasonable security logging; and</li>
+    <li>prompt restriction of accounts or files where misuse is suspected.</li>
+  </ul>
+  <p>No online system is completely secure.</p>
+
+  <h2>6. Who receives personal information</h2>
+  <p>
+    Paddlme may share information only as reasonably necessary for beta operation or as permitted by
+    law.
+  </p>
+
+  <p><strong>Beta users and the public</strong></p>
+  <p>
+    Account profile names or images may appear with listings and reviews. Public pages may show a
+    general location rather than an exact handover address, if that privacy control is working. The
+    app should not publicly display your email address or account UID.
+  </p>
+
+  <p><strong>Tally</strong></p>
+  <p>
+    Tally receives waitlist first name and email details and processes them according to Tally's
+    privacy arrangements.
+  </p>
+
+  <p><strong>Google, Firebase, and Stripe</strong></p>
+  <p>
+    Google/Firebase may process account, database, file, log, and app-function information. Stripe
+    may process test checkout and Stripe test account information. Stripe's own privacy terms apply
+    to data provided through its checkout or account flows.
+  </p>
+  <p>
+    Tally, Firebase, Stripe, Mapbox, and Facebook may process data in New Zealand or overseas.
+  </p>
+
+  <p><strong>Facebook</strong></p>
+  <p>
+    Facebook processes information under Facebook's own terms and privacy controls for the private
+    Group. Paddlme cannot control how Facebook protects or processes Group content.
+  </p>
+
+  <p><strong>Legal and safety disclosures</strong></p>
+  <p>
+    Paddlme may disclose information to comply with law, respond to a lawful request, investigate
+    serious misuse or fraud, protect safety, or defend a legal claim. Paddlme may disclose
+    information to a technical or privacy adviser under confidentiality and access controls.
+  </p>
+  <p>Paddlme does not sell beta user information.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>Paddlme keeps personal information only as long as needed for the beta:</p>
+  <ul>
+    <li>
+      <strong>Tally first name and email:</strong> 90 days after the beta or earlier on request, if
+      no active account need remains.
+    </li>
+    <li>
+      <strong>Beta account and profile:</strong> during the beta and 90 days after closure unless
+      longer retention is required.
+    </li>
+    <li>
+      <strong>Listings and booking test records:</strong> 90 days after the beta or after data
+      reset; delete earlier if not needed.
+    </li>
+    <li>
+      <strong>Bug reports:</strong> 90 days after resolution or beta close, subject to unresolved
+      safety or dispute needs.
+    </li>
+    <li>
+      <strong>Screenshots and recordings:</strong> delete within 90 days unless needed for an
+      unresolved report.
+    </li>
+    <li>
+      <strong>Terms acceptance record:</strong> retain for the duration of the beta and a reasonable
+      post-beta period.
     </li>
   </ul>
   <p>
-    We do not collect your name, phone number, postal address or payment details at this stage.
+    Paddlme may need to retain limited evidence for legal claims, fraud, security investigations, or
+    existing obligations. If data is deleted or de-identified, Paddlme may not be able to restore it.
+  </p>
+  <p>
+    If you ask Paddlme to delete feedback, Paddlme will assess whether it must preserve the record
+    for a legitimate security, legal, or dispute purpose.
   </p>
 
-  <h2>How we use it</h2>
+  <h2>8. Beta report and attachment access</h2>
+  <p>
+    Any user submitting feedback should be told that Paddlme administrators and authorised service
+    providers may access it.
+  </p>
+  <p>Before submitting, remove:</p>
   <ul>
-    <li>To email you when Paddlme launches in your area.</li>
-    <li>To understand how this page is performing so we can improve it.</li>
+    <li>passwords;</li>
+    <li>real card or bank details;</li>
+    <li>identity documents;</li>
+    <li>minors' information;</li>
+    <li>private addresses;</li>
+    <li>private medical information; and</li>
+    <li>third-party personal information.</li>
   </ul>
-  <p>We do not sell your email address, and we do not send marketing on behalf of anyone else.</p>
-
-  <h2>Who we share it with</h2>
   <p>
-    A small number of service providers help us run this page. They process your information only on
-    our behalf:
+    Paddlme staff will use attachments only to investigate and fix the report, except where external
+    review or legal duties require disclosure.
   </p>
+
+  <h2>9. Your choices and rights</h2>
+  <p>You can:</p>
   <ul>
-    <li><strong>Netlify</strong> — website hosting and waitlist form handling.</li>
-    <li><strong>EmailJS</strong> — sends the notification email when you join the waitlist.</li>
-    <li><strong>Google Analytics</strong> — aggregated usage statistics.</li>
+    <li>request access to personal information Paddlme holds about you;</li>
+    <li>ask Paddlme to correct inaccurate information;</li>
+    <li>ask for deletion of waitlist or beta feedback information, subject to legal exceptions;</li>
+    <li>withdraw from the waitlist or leave the Facebook Group;</li>
+    <li>close your Paddlme account or stop beta participation;</li>
+    <li>unsubscribe from beta marketing or non-essential email; and</li>
+    <li>complain to Paddlme or the Privacy Commissioner.</li>
   </ul>
   <p>
-    These providers are based overseas, so your information may be processed outside New Zealand. We
-    choose providers that are required to protect it to a comparable standard.
+    Paddlme may verify identity, account ownership, or authority before providing or correcting
+    information. Paddlme may charge a reasonable fee only in circumstances permitted by the Privacy
+    Act.
   </p>
-
-  <h2>Cookies</h2>
   <p>
-    Google Analytics sets cookies (named <strong>_ga</strong> and similar) to tell one visitor apart
-    from another. We do not use advertising cookies, tracking pixels or third-party ad networks. You
-    can block or delete cookies in your browser settings, and the waitlist form will still work.
+    To exercise a right, email
+    <a href="mailto:beta@paddlme.com"> beta@paddlme.com</a>.
   </p>
-
-  <h2>How long we keep it</h2>
   <p>
-    We keep your email address until you ask us to delete it, or until 12 months after launch,
-    whichever comes first. Analytics data is kept for Google Analytics' standard retention period.
+    If Paddlme does not agree with a correction request, Paddlme may keep a record of the correction
+    sought where required or permitted.
   </p>
-
-  <h2>Your rights</h2>
   <p>
-    Under the Privacy Act 2020 you can ask to see the personal information we hold about you, ask us
-    to correct it, or ask us to delete it. You can unsubscribe at any time using the link in any
-    email we send. If you are not satisfied with how we have handled your request, you can complain
-    to the Office of the Privacy Commissioner at
-    <a href="https://www.privacy.org.nz" target="_blank" rel="noopener noreferrer">privacy.org.nz</a
+    The New Zealand Privacy Commissioner is available at
+    <a href="https://www.privacy.org.nz" target="_blank" rel="noopener noreferrer"
+      > privacy.org.nz</a
     >.
   </p>
 
-  <h2>Security</h2>
+  <h2>10. Cookies and analytics</h2>
   <p>
-    We take reasonable steps to protect the information we hold, including storing only what we need
-    and limiting who can access it. No online service can be guaranteed to be completely secure.
+    This beta may use necessary browser storage or similar technology to keep you signed in and
+    operate feedback or security controls.
+  </p>
+  <p>Disabling some browser storage may prevent login or feedback features from working.</p>
+
+  <h2>11. Children</h2>
+  <p>
+    The beta requires participants to confirm that they are at least 18. Paddlme will investigate
+    reports that a person under 18 has joined and take appropriate action.
   </p>
 
-  <h2>Children</h2>
+  <h2>12. Overseas transfers</h2>
   <p>
-    This page and the waitlist are not intended for children under 13, and we do not knowingly
-    collect their information.
+    Paddlme may use service providers whose systems are outside New Zealand. Paddlme will take
+    reasonable steps to ensure the provider arrangements and information handling are appropriate
+    under the Privacy Act.
+  </p>
+  <p>
+    Waitlist, account, feedback, location, payment-test, and Facebook data may be processed in more
+    than one country.
   </p>
 
-  <h2>Changes</h2>
-  <p>If we change this policy we will update this page and change the date shown at the top.</p>
-
-  <h2>Contact</h2>
+  <h2>13. Privacy breaches</h2>
   <p>
-    For any question or request about your information, email
-    <a href="mailto:paddlme.contact@gmail.com"> paddlme.contact@gmail.com</a>.
+    If Paddlme detects a suspected privacy breach, Paddlme will assess seriousness and impact and
+    notify the Privacy Commissioner or affected people where required by the Privacy Act.
+  </p>
+  <p>
+    If you notice a suspected bug or data leak, stop using the affected feature where safe and report
+    it immediately using
+    <a href="mailto:beta@paddlme.com"> beta@paddlme.com</a>.
+  </p>
+  <p>Do not publicly post evidence containing another person's data.</p>
+
+  <h2>14. Updates to this policy</h2>
+  <p>
+    Paddlme may update this policy for changes in law, providers, beta features, or data practices.
+    Paddlme will publish the updated version and effective date.
+  </p>
+  <p>
+    Material changes will be described, and any fresh acceptance or notice required by law will be
+    provided before they affect your participation.
+  </p>
+
+  <h2>15. Contact</h2>
+  <p>
+    <strong>Beta privacy contact:</strong>
+    <a href="mailto:beta@paddlme.com">beta@paddlme.com</a><br />
+    <strong>Paddlme operator:</strong> Shalum Samuels (Founder/Developer), operating under the
+    working name Paddlme
   </p>
 </LegalLayout>

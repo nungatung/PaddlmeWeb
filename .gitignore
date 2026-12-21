@@ -22,3 +22,10 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# beta source documents
+BETA_TERMS_OF_USE.docx
+BETA_PRIVACY_POLICY.docx
+
+.commandcode 
+AGENTS.md 
