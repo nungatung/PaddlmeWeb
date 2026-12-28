@@ -7,11 +7,21 @@ export const SITE = {
   url: 'https://www.paddlme.com',
   tagline: "NZ's peer-to-peer water sports gear marketplace",
   description:
-    'Hire kayaks, SUPs and jet skis from locals near you, or list your gear free. Launching Hibiscus Coast 2026.',
+    'Hire kayaks, SUPs and jet skis from locals near you, or list your gear free. Launching Hibiscus Coast 2027.',
   locale: 'en_NZ',
   lang: 'en-NZ',
   themeColor: '#081F2D',
   defaultOgImage: '/og-image.jpg',
+  geo: {
+    region: 'NZ-AUK',
+    placename: 'Hibiscus Coast, Auckland, New Zealand',
+  },
+  address: {
+    locality: 'Auckland',
+    region: 'Auckland',
+    country: 'New Zealand',
+    countryCode: 'NZ',
+  },
   social: {
     instagram: 'https://instagram.com/paddlme.app',
     facebook: 'https://www.facebook.com/share/1C4RkePvdx/',

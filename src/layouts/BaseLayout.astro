@@ -36,6 +36,13 @@ const graph = {
       name: SITE.name,
       url: SITE.url,
       logo: absolute('/android-chrome-512x512.png'),
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: SITE.address.locality,
+        addressRegion: SITE.address.region,
+        addressCountry: SITE.address.countryCode,
+      },
+      areaServed: { '@type': 'Country', name: SITE.address.country },
       sameAs: [SITE.social.instagram, SITE.social.facebook],
     },
     {
@@ -57,6 +64,14 @@ const graph = {
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {!noindex && (
+      <>
+        <link rel="alternate" hreflang={SITE.lang} href={canonical} />
+        <link rel="alternate" hreflang="x-default" href={canonical} />
+      </>
+    )}
+    <meta name="geo.region" content={SITE.geo.region} />
+    <meta name="geo.placename" content={SITE.geo.placename} />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
     <meta name="theme-color" content={SITE.themeColor} />
 

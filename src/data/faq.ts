@@ -9,7 +9,7 @@ export const FAQ = [
       'Paddlme is a peer-to-peer marketplace that connects gear owners with people who want to rent it for a few hours, a day or longer. Users can browse listings, check availability, and book equipment all through the app. For owners, it’s an easy way to earn extra income from gear that would otherwise sit unused. For renters, it’s a convenient and affordable way to try new sports or rent gear for holidays and weekend adventures.',
   },
   {
-    question: 'How much does it cost to rent ot list on Paddlme?',
+    question: 'How much does it cost to rent or list on Paddlme?',
     answer:
       'It’s free to list your gear on Paddlme, with zero listing fees. Hosts set their own rental prices. For each booking paid through Paddlme, the host pays a 10% commission, automatically deducted from their payout. For customers, it’s free to browse and compare rental options. You pay the price shown for your booking, including any host delivery charges where applicable.',
   },
