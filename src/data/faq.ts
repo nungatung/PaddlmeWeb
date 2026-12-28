@@ -11,7 +11,7 @@ export const FAQ = [
   {
     question: 'How much does it cost to rent or list on Paddlme?',
     answer:
-      'It’s free to list your gear on Paddlme, with zero listing fees. Hosts set their own rental prices. For each booking paid through Paddlme, the host pays a 10% commission, automatically deducted from their payout. For customers, it’s free to browse and compare rental options. You pay the price shown for your booking, including any host delivery charges where applicable.',
+      'It’s free to list your gear on Paddlme, with zero listing fees. Hosts set their own rental prices. For each booking paid through Paddlme, the host pays a 10% service fee on kayaks and SUPs, or 15% on jet skis (and boats when available), automatically deducted from their payout. For customers, it’s free to browse and compare rental options. You pay the price shown for your booking, including any host delivery charges where applicable.',
   },
   {
     question: 'What is the safety checklist?',
@@ -46,7 +46,7 @@ export const FAQ = [
   {
     question: 'Is there a Paddlme mobile app?',
     answer:
-      "You can access Paddlme through our mobile responsive website on any device – phone, tablet, or computer. We’re working on a dedicated app for iOS and Android, but for now, the webapp has everything you need to rent or list gear on the go.",
+      "Paddlme will be available as both a mobile-responsive web app and dedicated iOS and Android apps. The web app launches first on the Hibiscus Coast in 2027, with the native apps to follow.",
   },
 ] as const;
 

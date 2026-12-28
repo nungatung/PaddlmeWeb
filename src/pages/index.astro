@@ -14,19 +14,19 @@ import { faqSchema } from '../data/faq';
 
 const schema = [
   {
-    '@type': 'MobileApplication',
+    '@type': ['WebApplication', 'MobileApplication'],
     name: 'Paddlme',
     url: 'https://www.paddlme.com',
     logo: absolute('/android-chrome-512x512.png'),
     description:
       "New Zealand's peer-to-peer water sports gear marketplace. Hire kayaks, SUPs, and jet skis from locals near you, or list your own gear for free.",
     applicationCategory: 'SportsApplication',
-    operatingSystem: ['iOS', 'Android'],
+    operatingSystem: ['Web', 'iOS', 'Android'],
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'NZD',
-      description: 'Free to list. 10-15% service fee per completed booking only.',
+      description: 'Free to list. 10% service fee on kayaks and SUPs, 15% on jet skis and boats, on completed bookings only.',
     },
     areaServed: { '@type': 'Country', name: 'New Zealand' },
   },
@@ -103,7 +103,7 @@ const schema = [
             <li aria-hidden="true" class="text-white/25">&middot;</li>
             <li>Free to list</li>
             <li aria-hidden="true" class="text-white/25">&middot;</li>
-            <li>10-15% service fee on completed bookings only</li>
+            <li>10% service fee on kayaks &amp; SUPs, 15% on jet skis, completed bookings only</li>
           </ul>
         </div>
 
