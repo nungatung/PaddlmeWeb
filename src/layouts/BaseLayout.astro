@@ -27,12 +27,14 @@ const {
 
 const pageTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} · ${SITE.tagline}`;
 const canonical = absolute(Astro.url.pathname);
+const organizationId = absolute('/#organization');
 
 const graph = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Organization',
+      '@id': organizationId,
       name: SITE.name,
       url: SITE.url,
       logo: absolute('/android-chrome-512x512.png'),
@@ -47,8 +49,10 @@ const graph = {
     },
     {
       '@type': 'WebSite',
+      '@id': absolute('/#website'),
       name: SITE.name,
       url: SITE.url,
+      publisher: { '@id': organizationId },
       inLanguage: SITE.lang,
     },
     ...schema,

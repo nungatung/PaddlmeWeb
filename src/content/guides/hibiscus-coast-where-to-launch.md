@@ -1,8 +1,8 @@
 ---
 title: "Where to launch a kayak on the Hibiscus Coast"
-description: "Eight spots on the Hibiscus Coast worth putting a kayak in, what each one is like, which wind ruins it, and where to hire gear."
+description: "Eight kayak launch spots on the Hibiscus Coast: what each one is like, which wind ruins it, when to go, lifejacket rules, and Paddlme's 2027 launch plan."
 publishDate: 2026-10-12
-updatedDate: 2026-10-12
+updatedDate: 2026-12-28
 author: "Paddlme"
 authorNote: "We're building peer-to-peer gear hire on the Hibiscus Coast and paddle these spots. Local detail checked against Auckland Council and Maritime NZ guidance."
 ogImage: "/og-image.jpg"
@@ -21,7 +21,7 @@ faqs:
   - question: "Do you need a lifejacket to kayak in New Zealand?"
     answer: "Yes. Everyone on board has to wear a properly fitted, compliant lifejacket the whole time you are underway, on any recreational watercraft. That covers kayaks, paddleboards and jet skis, and checking it before you hit the water is the legal responsibility of the person in charge."
   - question: "Where can I hire a kayak on the Hibiscus Coast?"
-    answer: "Paddlme is launching peer-to-peer kayak and SUP hire on the Hibiscus Coast in 2026, which means hiring from a local owner instead of a rental operator. Join the waitlist and we will tell you when it opens in your area."
+    answer: "Paddlme is not hiring gear yet. Peer-to-peer kayak and SUP hire is planned to launch on the Hibiscus Coast in 2027, connecting you with local owners instead of a rental operator. Join the waitlist and we will tell you when it opens in your area."
 draft: false
 ---
 
@@ -48,13 +48,6 @@ Beginners should start in the harbour. The gulf is the better paddle on a still 
 | Arkles Bay | Sheltered | Short calm sessions near home | Very limited parking |
 | Gulf Harbour | Marina and harbour | A flat water loop | Constant boat traffic |
 | Army Bay | Open, at the peninsula tip | Confident paddlers, birdlife | Exposed and a long way from help |
-
-<!--
-  VERIFY before publishing: parking charges, ramp condition, seasonal closures,
-  and whether any spot has a council no-launch rule. The descriptions above are
-  deliberately kept to what can be stood behind; the gaps are the specifics a
-  local would know.
--->
 
 ## Read the wind first
 
@@ -118,17 +111,9 @@ At the tip of the peninsula inside Shakespear Regional Park. Open water, exposed
 
 **Best for** confident paddlers chasing open water. **Watch** the exposure and the distance from help.
 
-<!--
-  INTERNAL LINKS: once /kayak-hire/orewa and /kayak-hire/whangaparaoa exist,
-  link the Orewa, Red Beach and Stanmore Bay entries to them. Until then,
-  leaving them unlinked beats linking to a page that doesn't exist.
--->
-
 ## Worth the drive north
 
 Wenderholm Regional Park sits at the Puhoi River mouth, about twenty minutes past Waiwera. Paddling up the river on a rising tide and back down on the falling one is the calmest water in the area, and the sensible choice when the coast is blown out. Mahurangi Harbour, another twenty minutes on, is the other reliable sheltered paddle.
-
-<!-- VERIFY: launching access at Wenderholm and any Auckland Council permit requirements. -->
 
 ## Lifejackets and the basics
 
@@ -148,6 +133,6 @@ Winter on this coast is quiet and often beautiful, given a wetsuit and a low win
 
 ## Hiring gear
 
-Paddlme is building a peer-to-peer marketplace so you can hire a kayak or SUP from someone in your own suburb instead of driving to a rental operator. It launches on the Hibiscus Coast in 2026 and rolls out across New Zealand after that.
+Paddlme is building a peer-to-peer marketplace so you can hire a kayak or SUP from someone in your own suburb instead of driving to a rental operator. It launches on the Hibiscus Coast in 2027 and rolls out across New Zealand after that.
 
 If you'd rather not own a kayak for the four weekends a year you actually use one, [join the waitlist](/) and we'll tell you when it opens in your area.

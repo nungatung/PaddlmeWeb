@@ -9,19 +9,28 @@ const guides = (await getCollection('guides', ({ data }) =>
   import.meta.env.PROD ? !data.draft : true
 )).sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
 
+const description =
+  'Where to paddle in New Zealand, which kayak and SUP launch spots actually work, what gear to hire, and what it costs. Practical guides from the Paddlme team.';
+
 const schema = [
   {
     '@type': 'CollectionPage',
     name: 'Paddlme guides',
     url: absolute('/guides/'),
+    description,
     inLanguage: SITE.lang,
+    hasPart: guides.map((entry) => ({
+      '@type': 'Article',
+      headline: entry.data.title,
+      url: absolute(`/guides/${entry.id}/`),
+    })),
   },
 ];
 ---
 
 <BaseLayout
-  title="Kayaking and paddling guides"
-  description="Where to paddle in New Zealand, what gear to hire, and how much it costs. Guides from the Paddlme team."
+  title="Kayaking & Paddling Guides in New Zealand"
+  description={description}
   schema={schema}
 >
   <header class="bg-ocean-950">
@@ -43,7 +52,7 @@ const schema = [
     <h1
       class="font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] text-ocean-950 md:text-[2.6rem]"
     >
-      Guides
+      Kayaking and paddling guides in New Zealand
     </h1>
     <p class="mt-4 leading-relaxed text-ocean-700">
       Where to paddle, what to hire, and what it actually costs.
